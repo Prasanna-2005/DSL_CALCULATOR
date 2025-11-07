@@ -1,0 +1,76 @@
+2 + 3
+10 - 4
+3 * 7
+15 / 3
+2 ^ 8
+(5 + 3) * 2
+-10 + 15
+x = 5
+y = x * 3
+z = x + y
+pi
+e
+pi * 2
+sin(0)
+cos(0)
+tan(0)
+sin(pi/2)
+cos(pi * 1)
+log(e * 1)
+exp(0)
+sqrt(25)
+sqrt(2)
+f(x) = x^2 + 3*x + 2
+f(0)
+f(1)
+f(-1)
+g(t) = sin(t) + cos(t)
+g(0)
+g(pi/2)
+deriv of x wrt x
+deriv of x^2 wrt x
+deriv of x^3 wrt x
+deriv of sin(x) wrt x
+deriv of cos(x) wrt x
+deriv of exp(x) wrt x
+deriv of log(x) wrt x
+deriv of x^2 + 3*x + 1 wrt x
+integral of 1 wrt x
+integral of x wrt x
+integral of x^2 wrt x
+integral of sin(x) wrt x
+integral of cos(x) wrt x
+integral of exp(x) wrt x
+integral of 1/x wrt x
+integral of 1 from x=0 to 5
+integral of x from x=0 to 2
+mean of [10, 20, 30, 40, 50]
+median of [10, 20, 30, 40, 50]
+mode of [1, 2, 2, 3, 3, 3, 4]
+min of [5, 2, 8, 1, 9]
+max of [5, 2, 8, 1, 9]
+range of [5, 2, 8, 1, 9]
+sum of [1, 2, 3, 4, 5]
+variance of [2, 4, 6, 8, 10]
+stddev of [2, 4, 6, 8, 10]
+q1 of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+q2 of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+q3 of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+iqr of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+mean of [100, 200, 300]
+median of [1, 3, 5, 7, 9]
+stddev of [10, 12, 23, 23, 16, 23, 21, 16]
+variance of [10, 12, 23, 23, 16, 23, 21, 16]
+cv of [10, 12, 23, 23, 16, 23, 21, 16]
+skewness of [1, 2, 3, 4, 5, 6, 7, 8, 9]
+kurtosis of [1, 2, 3, 4, 5, 6, 7, 8, 9]
+mean of [5.5, 6.2, 7.8, 8.1, 9.3]
+median of [15.5, 22.3, 18.7, 25.1, 19.9]
+sum of [1.1, 2.2, 3.3, 4.4, 5.5]
+min of [-5, -2, 0, 3, 7]
+max of [-5, -2, 0, 3, 7]
+mean of [1+1, 2+2, 3+3]
+sum of [2^2, 3^2, 4^2]
+mean of [sin(0), cos(0), tan(0)]
+stddev of [pi, e, 2*pi]
+exit
